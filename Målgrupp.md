@@ -1,18 +1,18 @@
-### Persona 1:
+### Målgrupp 1:
 Personer mellan åldern 15-20 år som söker efter ett sofistikerat lantbruksgymnasium och vill ha en obeskrivlig
 koppling med natur och djur som även vill ha en karriär inom lantbruk.
 
-### Persona 2:
-lärare som söker efter ett jobb på ett gymnasium
+### Målgrupp 2:
+lärare som söker efter ett jobb på ett lantbruksgymnasium
 
-### Persona 3:
+### Målgrupp 3:
 Personer mellan åldern 15-20 år som söker efter ett sofistikerat lantbruksgymnasium och vill ha en obeskrivlig
 koppling med natur och djur som även vill ha en karriär inom lantbruk.
 
-### Persona 4:
+### Målgrupp 4:
 Personer mellan åldern 15-20 år som söker efter ett sofistikerat lantbruksgymnasium och vill ha en obeskrivlig
 koppling med natur och djur som även vill ha en karriär inom lantbruk.
 
-### Persona 5:
+### Målgrupp 5:
 Personer mellan åldern 15-20 år som söker efter ett sofistikerat lantbruksgymnasium och vill ha en obeskrivlig
 koppling med natur och djur som även vill ha en karriär inom lantbruk.
