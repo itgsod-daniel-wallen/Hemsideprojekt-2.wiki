@@ -8,4 +8,4 @@ lärare som har som mål att söka jobb på ett lantbruksgymnasium
 Föräldrar för "målgrupp 1" som har mål att kunna se hur det går för deras barn
 
 ### Målgrupp 4:
-Personer som redan går i gymnasiet och har mål att ta reda på vad det är för mat i skolan under veckan
+Personer som redan går i gymnasiet och har mål att ta reda på vad det är för mat i skolan under veckan och se sitt schema
