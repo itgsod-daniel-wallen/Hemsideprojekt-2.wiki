@@ -1,4 +1,5 @@
 ##Persona1:
-Olof Jespersson är 15 år gammal och är väldigt intresserad av lantbruk.
+Olof Jespersson är 15 år gammal och är väldigt intresserad av lantbruk. Eftersom Olof tycker att skolmaten är jätte viktigt när man väljer skola eftersom det är det han kommer äta till lunch nästan varje dag i 3 år. Men tyvärr kan han inte hitta någon information om skolmaten på gymnasieskolornas hemsidor. Olof tycker också att schemat är viktigt då han bor mitt ute på landet och måste därför veta ifall skolans schema passar till bussarna som inte går speciellt ofta vid honom. Detta hittar han ingen information om heller och letar därför fortfarande efter ett passande gymnasium.
 
 ##Persona2:
+Birgitta Bitterf*tta är 63 år gammal och har precis blivit sparkat från sitt lärarjobb på ett lantbruksgymnasium. Hon letar nu efter ett nytt jobb på ett lantbruksgymnasium. Eftersom hon inte orkar gå på massor med arbetsintervjuer så letar hon efter ett lantbruksgymnasium med en hemsida där man kan ansöka jobb enkelt direkt från hemsidan.
