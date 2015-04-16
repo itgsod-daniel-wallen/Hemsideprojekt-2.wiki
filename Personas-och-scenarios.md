@@ -11,5 +11,4 @@ Olof Surfar in på Lantbruksgymnasiets hemsida. Han klickar på "Schema" och try
 Birgitta Alexsson är 63 år gammal och har precis blivit sparkat från sitt lärarjobb på ett lantbruksgymnasium. Hon letar nu efter ett nytt jobb på ett lantbruksgymnasium. Eftersom hon inte orkar gå på massor med arbetsintervjuer så letar hon efter ett lantbruksgymnasium med en hemsida där man kan ansöka jobb enkelt direkt från hemsidan.
 
 ###Scenario2.1:
-
-###Scenario2.2:
+Birgitta Alexsson Surfar in på Lantbruksgymnasiets hemsida. Hon klickar på "Ansöka Jobb" och skriver in allt i formuläret. Och klickar skicka.
