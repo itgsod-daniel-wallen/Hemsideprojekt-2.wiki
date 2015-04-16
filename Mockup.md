@@ -1,4 +1,4 @@
-![](http://imgur.com/ccI1Cfy,26LfGXZ,WxiIfF3,MU9RHYP)
-![](http://imgur.com/ccI1Cfy,26LfGXZ,WxiIfF3,MU9RHYP#1)
-![](http://imgur.com/ccI1Cfy,26LfGXZ,WxiIfF3,MU9RHYP#2)
-![](http://imgur.com/ccI1Cfy,26LfGXZ,WxiIfF3,MU9RHYP#3)
+![](http://i.imgur.com/ccI1Cfy.jpg)
+![](http://i.imgur.com/26LfGXZ.jpg)
+![](http://i.imgur.com/WxiIfF3.jpg)
+![](http://i.imgur.com/MU9RHYP.jpg)
