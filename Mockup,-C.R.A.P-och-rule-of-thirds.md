@@ -1,6 +1,7 @@
-![](http://i.imgur.com/ccI1Cfy.jpg)
-![](http://i.imgur.com/26LfGXZ.jpg)
-![](http://i.imgur.com/WxiIfF3.jpg)
-![](http://i.imgur.com/MU9RHYP.jpg)
+![](http://i.imgur.com/x0so8DV.jpg)
+![](http://i.imgur.com/jHVFCL7.jpg)
+![](http://i.imgur.com/IQsuGTb.jpg)
+När man trycker på "mer info" ska det komma upp något som säger vad maten innehåller
+![](http://i.imgur.com/8kLzuAw.jpg)
 När man trycker på "send" ska det komma upp nåt som confirmar att det har skickats
 #### Rule of Thirds, screenshots av hemsida
