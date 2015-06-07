@@ -8,4 +8,3 @@ När man trycker på "mer info" ska det komma upp något som säger vad maten in
 #Ansök
 ![](http://i.imgur.com/8kLzuAw.jpg)
 När man trycker på "send" ska det komma upp nåt som confirmar att det har skickats
-#### Rule of Thirds, screenshots av hemsida
